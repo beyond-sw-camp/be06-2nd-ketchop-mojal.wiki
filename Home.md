@@ -1,4 +1,7 @@
 Welcome to Our wiki!
 
-## 기능테스트
+## 1. 기능테스트
 [기능테스트 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EA%B8%B0%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+
+## 2. 소프트웨어 아키텍쳐
+[소프트웨어 아키텍쳐 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EC%86%8C%ED%94%84%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90#%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98---%EB%AA%A8%EB%86%80%EB%A6%AC%EC%8B%9D)
