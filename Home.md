@@ -8,3 +8,6 @@ Welcome to Our wiki!
 
 ## 3. 시스템 아키텍쳐
 [시스템 아키텍쳐 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
+
+## 4. 시퀀스 다이어그램
+[시퀀스 다이어그램 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
