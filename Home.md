@@ -11,3 +11,6 @@ Welcome to Our wiki!
 
 ## 4. 시퀀스 다이어그램
 [시퀀스 다이어그램 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+
+## 5. 코드 컨벤션
+[코드 컨벤션 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)
