@@ -14,3 +14,6 @@ Welcome to Our wiki!
 
 ## 5. 코드 컨벤션
 [코드 컨벤션 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+## 6. 성능개선
+[성능개선 wiki](https://github.com/beyond-sw-camp/be06-2nd-ketchop-mojal/wiki/%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0)
